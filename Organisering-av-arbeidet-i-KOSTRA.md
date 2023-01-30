@@ -11,3 +11,27 @@ Arbeidsgruppene i KOSTRA har ansvar for å innhente informasjon om, og utarbeide
 Arbeidet i arbeidsgruppene springer ut fra [årlige mandater som Samordningsrådet for KOSTRA har gitt](https://www.ssb.no/kostra/om-kostra/mandat-til-arbeidsgruppene) sin tilslutning til. Arbeidet dokumenteres i rapporter som legges ut på ssb.no (lenke finnes litt lengre ned på siden her).
 
 Regnskapsgruppa er i likhet med de øvrige arbeidsgruppene bredt sammensatt. Det er Kommunal- og moderniseringsdepartementet (KDD) som leder gruppa, og du finner mer informasjon, samt [møtereferater på KDDs nettsider](https://www.regjeringen.no/no/tema/kommuner-og-regioner/kommuneokonomi/kostra/id1233/).
+
+## KOSTRA arbeidsgruppe barnehage
+
+Publisert: 15. mars 2018
+
+Arbeidsgruppen har ansvar for følgende funksjoner:
+
+201 Førskole
+211 Styrket tilbud til førskolebarn
+221 Førskolelokaler og skyss
+
+### Medlemmer i arbeidsgruppen:
+
+Elisabeth Haraldsrud (leder) | SSB, Seksjon for utdannings- og kulturstatistikk
+-- | --
+Per Tuhus | SSB, Seksjon for utdannings- og kulturstatistikk
+Anne Brit Thorud | SSB, Seksjon for offentlige finanser
+Line Hjort Sørensen | Utdanningsdirektoratet
+Tormod Reiersen | Kommunal- og distriktsdepartementet (KDD)
+Elen-Cecilie Isdahl | Trondheim kommune (KS)
+Christian Weisæth Monsbakken | KS
+Øyvind Kaspersen | Oslo kommune
+Thomas Wegner Thomassen | Statsforvalteren i Rogaland
+
