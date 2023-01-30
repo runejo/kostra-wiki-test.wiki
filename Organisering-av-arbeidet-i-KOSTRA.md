@@ -35,4 +35,5 @@ Christian Weisæth Monsbakken | KS
 Øyvind Kaspersen | Oslo kommune
 Thomas Wegner Thomassen | Statsforvalteren i Rogaland
 
-[Referat fra møte 20221115.pdf](https://github.com/runejo/kostra-wiki-test/files/10535711/Referat.fra.mote.20221115.pdf)
+* [Referat fra møte i arbeidsgruppa 15.11.2022 (pdf)](https://github.com/runejo/kostra-wiki-test/files/10535711/Referat.fra.mote.20221115.pdf)
+* [Referat fra møte i arbeidsgruppa 31.11.2021 (pdf)](https://github.com/runejo/kostra-wiki-test/files/10535732/Referat.fra.mote.20211131.pdf)
