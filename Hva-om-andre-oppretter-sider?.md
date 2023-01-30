@@ -1,0 +1,1 @@
+Kan vi begrense hvem som får bidra?
